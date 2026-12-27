@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="248" viewBox="0 0 900 248" role="img" aria-label="Hariom Joshi makes free apps">
+  <title>Hariom Joshi makes free apps</title>
+  <rect x="0.5" y="0.5" width="899" height="247" rx="2" fill="#e8e8e3" stroke="#cfcfc7" stroke-width="1"/>
+
+  <!-- Left editorial stripe band -->
+  <g transform="translate(0,0)">
+    <rect x="0" y="0" width="8" height="248" fill="#181715"/>
+    <rect x="8" y="0" width="4" height="248" fill="#bfb21a"/>
+    <rect x="12" y="0" width="3" height="248" fill="#dcdcd6"/>
+    <rect x="15" y="0" width="2" height="248" fill="#181715"/>
+  </g>
+
+  <!-- Subtle architectural corner lines (echoing hub-arch) -->
+  <g fill="none" stroke="#cfcfc7" stroke-width="1">
+    <line x1="680" y1="0" x2="680" y2="248"/>
+    <line x1="740" y1="0" x2="740" y2="248"/>
+    <line x1="820" y1="0" x2="820" y2="248"/>
+    <line x1="680" y1="68" x2="900" y2="68"/>
+    <line x1="680" y1="184" x2="900" y2="184"/>
+  </g>
+  <!-- Editorial brass & ink geometric emblem on the right -->
+  <g transform="translate(740, 68)">
+    <rect x="0" y="0" width="80" height="116" fill="#dcdcd6"/>
+    <rect x="0" y="0" width="80" height="26" fill="#181715"/>
+    <rect x="0" y="26" width="80" height="10" fill="#bfb21a"/>
+    <rect x="14" y="54" width="52" height="4" fill="#181715"/>
+    <rect x="14" y="66" width="36" height="4" fill="#585751"/>
+    <rect x="14" y="78" width="44" height="4" fill="#585751"/>
+    <rect x="14" y="96" width="16" height="10" fill="#bfb21a"/>
+    <rect x="34" y="96" width="32" height="10" fill="#181715"/>
+  </g>
+  <text x="880" y="42" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10" letter-spacing="2" fill="#585751">ISSUE · 2026</text>
+  <text x="880" y="220" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10" letter-spacing="1.5" fill="#585751">28.02°N · 73.31°E</text>
+
+  <!-- Eyebrow tag -->
+  <rect x="46" y="34" width="10" height="10" fill="#bfb21a"/>
+  <text x="64" y="43" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" font-weight="600" letter-spacing="2" fill="#585751">HARI45WAVIN  ·  BIKANER, RAJASTHAN  ·  IIITBBSR</text>
+
+  <!-- Display serif title -->
+  <text x="46" y="106" font-family="Georgia, 'Times New Roman', Times, serif" font-size="44" font-weight="700" letter-spacing="-0.8" fill="#181715">Hariom Joshi</text>
+  <text x="46" y="150" font-family="Georgia, 'Times New Roman', Times, serif" font-size="38" font-weight="700" font-style="italic" letter-spacing="-0.6" fill="#181715">makes free apps.</text>
+
+  <!-- Manifesto line -->
+  <line x1="46" y1="170" x2="104" y2="170" stroke="#bfb21a" stroke-width="3"/>
+  <text x="116" y="174" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" fill="#585751">If it&#39;s free for me, it should be free for you.</text>
+
+  <!-- Bottom disciplines bar -->
+  <line x1="46" y1="196" x2="646" y2="196" stroke="#cfcfc7" stroke-width="1"/>
+  <text x="46" y="220" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" letter-spacing="0.8" fill="#181715">ANDROID (KOTLIN)</text>
+  <text x="176" y="220" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" fill="#bfb21a">■</text>
+  <text x="194" y="220" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" letter-spacing="0.8" fill="#181715">DESKTOP (ELECTRON)</text>
+  <text x="342" y="220" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" fill="#bfb21a">■</text>
+  <text x="360" y="220" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" letter-spacing="0.8" fill="#181715">LINUX (HYPRLAND)</text>
+  <text x="494" y="220" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" fill="#bfb21a">■</text>
+  <text x="512" y="220" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" letter-spacing="0.8" fill="#181715">AI &amp; WEB TOOLS</text>
+</svg>
